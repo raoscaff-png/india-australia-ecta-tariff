@@ -52,7 +52,7 @@ The scripts need only Python 3. DFAT's site does not serve scripted downloads, s
 ## How it is checked
 
 - **Two independent readings.** The build reads the Word files' own XML. `crosscheck.py` converts them with a different tool and compares every printed cell of all 18,388 lines, ignoring spacing.
-- **The PDF edition.** `crosscheck_pdf.py` also compares India's schedule with the separate PDF that DFAT publishes. All eight printed columns match in order over its 885 pages. Two known differences are in the PDF: it cuts the long duty text on 145 vehicle lines at the foot of the page, and drops one hyphen on line 2813.
+- **The PDF edition.** `crosscheck_pdf.py` also compares India's schedule with the separate PDF that DFAT publishes. All eight printed columns match in order over its 885 pages. The two editions differ in two small ways: the PDF cuts the long duty text on 145 vehicle lines at the foot of the page, and seven descriptions (four lines, three headings) differ by one hyphen. The Word text is used.
 - **A validator** checks line counts, code format and order, that the base rate is the customs duty plus AIDC, that each staging category carries its date, and that quotas, named goods and wine carry their conditions.
 - **The validator is proven** by 29 deliberate faults, each of which it must catch (`MUTATION-LOG.txt`).
 

@@ -14,8 +14,8 @@ from os.path import commonprefix
 from build import INDIA, INDIA_FIELDS, rows
 
 PDF, PAGES = INDIA.with_suffix(".pdf"), 885
-# the PDF drops the hyphen after "phenyl]" at the edge of this cell; read by eye
-MISSING_HYPHEN = "phenyl]-3-methoxyacrylate"
+# descriptions where the two editions differ by one hyphen, by the code as printed
+HYPHEN = {"29189920", "39159030", "70191900", "84715000", "3301", "7216", "8442"}
 EDGES = (40, 80, 126, 286.5, 327, 356, 417, 500, 620)
 HEADER_BOTTOM, FOOTER_TOP = 122, 755
 WORD = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>')
@@ -54,11 +54,19 @@ def main():
     table = [r for r in rows(INDIA) if len(r) == 8 and r[1].isdigit()]
     bad = 0
     for i, name in enumerate(INDIA_FIELDS):
-        pdf, at, cut, fault = "".join(p[i] for p in pages), 0, 0, None
+        pdf, at, cut, hyphens, fault = "".join(p[i] for p in pages), 0, 0, 0, None
         for r in table:
             cell = norm(r[i])
-            if MISSING_HYPHEN in cell:
-                cell = cell.replace("]-3", "]3")
+            if name == "description" and r[1] in HYPHEN:
+                # match around hyphens on this cell only, and require exactly one to differ
+                end = at
+                for ch in cell.replace("-", ""):
+                    while pdf[end:end + 1] == "-":
+                        end += 1
+                    end += pdf[end:end + 1] == ch
+                got = pdf[at:end]
+                if got.replace("-", "") == cell.replace("-", "") and abs(len(got) - len(cell)) == 1:
+                    cell, hyphens = got, hyphens + 1
             if not pdf.startswith(cell, at):
                 same = len(commonprefix([cell, pdf[at:at + len(cell)]]))
                 if not (name == "customs_duty" and "BCD" in r[i] and same >= 150):
@@ -69,7 +77,7 @@ def main():
         if not fault and at != len(pdf):
             fault = f"PDF has more text: {pdf[at:at + 60]!r}"
         bad += bool(fault)
-        print(f"FAIL {name}: {fault}" if fault else f"ok   {name}: {at} characters match in order" + (f"; {cut} vehicle lines cut short in the PDF" if cut else ""))
+        print(f"FAIL {name}: {fault}" if fault else f"ok   {name}: {at} characters match in order" + (f"; {cut} vehicle lines cut short in the PDF" if cut else "") + (f"; {hyphens} listed cells differ by one hyphen" if hyphens else ""))
     return bad
 
 
