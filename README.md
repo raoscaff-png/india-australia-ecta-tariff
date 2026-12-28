@@ -43,6 +43,7 @@ Compiled by Anil Yadav and RAOSCAFF from the agreement text published by Austral
 | `scripts/build.py` | Rebuilds the CSVs from `source/` |
 | `scripts/validate.py` | Fails on any row that breaks the contract |
 | `scripts/crosscheck.py` | Compares every printed cell with a second reading (macOS, uses `textutil`) |
+| `scripts/crosscheck_pdf.py` | Compares India's schedule with DFAT's PDF edition (needs `pdftotext`) |
 | `scripts/prove_checks.py` | Breaks the data on purpose and requires the validator to fail |
 | `MUTATION-LOG.txt` | The output of that proof |
 
@@ -51,6 +52,7 @@ The scripts need only Python 3. DFAT's site does not serve scripted downloads, s
 ## How it is checked
 
 - **Two independent readings.** The build reads the Word files' own XML. `crosscheck.py` converts them with a different tool and compares every printed cell of all 18,388 lines, ignoring spacing.
+- **The PDF edition.** `crosscheck_pdf.py` also compares India's schedule with the separate PDF that DFAT publishes. All eight printed columns match in order over its 885 pages. Two known differences are in the PDF: it cuts the long duty text on 145 vehicle lines at the foot of the page, and drops one hyphen on line 2813.
 - **A validator** checks line counts, code format and order, that the base rate is the customs duty plus AIDC, that each staging category carries its date, and that quotas, named goods and wine carry their conditions.
 - **The validator is proven** by 29 deliberate faults, each of which it must catch (`MUTATION-LOG.txt`).
 
