@@ -1,5 +1,7 @@
 # India and Australia ECTA: tariff commitments, line by line
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25731650.svg)](https://doi.org/10.5281/zenodo.25731650)
+
 Every tariff commitment in the Australia-India Economic Cooperation and Trade Agreement (in force 29 December 2022), read from the official schedules and put in tables.
 
 - **India's schedule:** 11,908 tariff lines at HS 8 digits, with the duty, base rate, staging, conditions, what each line ends at and when.
@@ -69,7 +71,7 @@ The scripts need only Python 3. DFAT's site does not serve scripted downloads, s
 
 ## How to cite
 
-Yadav, Anil and RAOSCAFF (2026). *India and Australia ECTA: tariff commitments, line by line*, version 1.0. RAOSCAFF.
+Yadav, Anil and RAOSCAFF (2026). *India and Australia ECTA: tariff commitments, line by line*, version 1.0. RAOSCAFF. https://doi.org/10.5281/zenodo.25731650
 
 ## Licence
 
