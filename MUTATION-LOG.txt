@@ -1,0 +1,30 @@
+ok   unchanged: exit 0 | 0 failure(s); India 11908 lines, Australia 6480 lines
+ok   line dropped: exit 1 | FAIL India line 502: out of sequence, expected 501
+ok   last line dropped: exit 1 | FAIL India: 11907 lines, staging counts {'EL': 3540, 'EIF': 4760, '7': 2526, 'TRQ': 7, '10': 19, '5': 859, '3': 196}; expected 11908, {'EIF': 4760, '3': 196, '5': 860, '7': 2526, '10': 19, 'TRQ': 7, 'EL': 3540}
+ok   duplicate line: exit 1 | FAIL India line 601: out of sequence, expected 602
+ok   first zero lost from HS code: exit 1 | FAIL India line 4: HS code '1013010' is not 8 digits
+ok   HS code out of order: exit 1 | FAIL India line 301: HS code 01012100 out of order after 03055910
+ok   empty heading: exit 1 | FAIL India line 701: empty heading
+ok   empty description: exit 1 | FAIL India line 701: empty description
+ok   base rate leaves out AIDC: exit 1 | FAIL India line 599: base rate '10' is not customs duty plus AIDC
+ok   AIDC not a number: exit 1 | FAIL India line 599: AIDC '4O' is not a number
+ok   compound duty cut short: exit 1 | FAIL India line 5687: duty '10.0% or Rs. 150 per kg.,' not recognised or wrongly summed
+ok   dual gold rate changed: exit 1 | FAIL India line 7973: base rate '' is not customs duty plus AIDC
+ok   seven-year line given five-year date: exit 1 | FAIL India line 114: end_date '2026-01-01' does not match staging 7
+ok   line moved from 7 to 5 years with its date: exit 1 | FAIL India: 11908 lines, staging counts {'EL': 3540, 'EIF': 4760, '5': 861, '7': 2525, 'TRQ': 7, '10': 19, '3': 196}; expected 11908, {'EIF': 4760, '3': 196, '5': 860, '7': 2526, '10': 19, 'TRQ': 7, 'EL': 3540}
+ok   exclusion shown as duty free: exit 1 | FAIL India line 1: ('EL', 'EL', 'duty free') should be ('EL', 'EL', 'excluded from any commitment')
+ok   final duty wrong: exit 1 | FAIL India line 519: ('7', 'R', '0%') should be ('7', 'R', '30%')
+ok   final duty above base rate: exit 1 | FAIL India line 519: final duty 90% against base rate 60
+ok   sheep meat limit lost: exit 1 | FAIL India line 57: condition does not name the goods
+ok   hearing aid limit lost: exit 1 | FAIL India line 11452: condition does not name the goods
+ok   lentil quota volume changed: exit 1 | FAIL India line 613: quota volume does not match
+ok   cotton quota shown as half duty: exit 1 | FAIL India line 5749: ('TRQ', 'T+E', '50% of the MFN duty, within an annual quota') should be ('TRQ', 'T+E', 'duty free, within an annual quota')
+ok   wine shown as duty free: exit 1 | FAIL India line 1521: ('10', 'R+C', 'duty free') should be ('10', 'R+C', 'reduced by price band, see wine-appendix.csv')
+ok   missing source_doc: exit 1 | FAIL India line 901: empty source_doc
+ok   Australia line dropped: exit 1 | FAIL Australia: 6479 lines, {'A': 6366, 'B5': 113}
+ok   Australia duplicate: exit 1 | FAIL Australia 0106.11.00: bad code, duplicate or out of order
+ok   Australia B5 given day-one date: exit 1 | FAIL Australia 7208.10.00: outcome does not match staging 'B5'
+ok   Australia category swapped with its date: exit 1 | FAIL Australia: 6480 lines, {'A': 6368, 'B5': 112}
+ok   Australia unknown rate: exit 1 | FAIL Australia 0102.29.00: base rate '50%' not recognised, or an empty cell
+ok   wine band rate changed: exit 1 | FAIL wine appendix differs from the printed table
+ok   source file altered: exit 1 | FAIL source file source/aiecta-02a-au-2-tariff-commitments-schedule-of-australia.docx missing or changed since build

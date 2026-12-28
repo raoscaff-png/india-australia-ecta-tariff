@@ -1,0 +1,37 @@
+cif_value_usd_750ml,step,duty,source_doc
+CIF<5,existing duty,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,entry into force,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 1,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 2,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 3,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 4,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 5,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 6,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 7,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 8,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 9,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF<5,year 10,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,existing duty,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,entry into force,100%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 1,95%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 2,90%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 3,85%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 4,80%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 5,75%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 6,70%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 7,65%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 8,60%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 9,55%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+5<=CIF<15,year 10,50%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,existing duty,150%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,entry into force,75%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 1,70%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 2,65%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 3,60%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 4,55%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 5,50%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 6,45%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 7,40%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 8,35%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 9,30%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx
+CIF>= 15,year 10,25%,aiecta-02a-in-2-tariff-commitments-schedule-of-india.docx

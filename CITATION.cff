@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "India and Australia ECTA: tariff commitments, line by line"
+version: "1.0"
+authors:
+  - family-names: Yadav
+    given-names: Anil
+    affiliation: RAOSCAFF
+  - name: RAOSCAFF
+    website: "https://raoscaff.com"
+url: "https://raoscaff.com/trade/routes/australia-to-india"
+license: CC-BY-4.0
+keywords: [India, Australia, ECTA, free trade agreement, tariff schedule, customs duty, trade policy, open data]
+abstract: "India's 11,908 and Australia's 6,480 tariff commitments at HS 8 digits under the Australia-India Economic Cooperation and Trade Agreement, in force 29 December 2022, with base rate, staging, conditions, outcome and date, plus India's wine appendix. Built from the official DFAT schedules and matched in full against a second, independent reading."
